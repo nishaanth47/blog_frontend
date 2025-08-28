@@ -1,0 +1,46 @@
+<div class="theme-container">
+  <div class="container mt-5">
+    <div *ngIf="loading" class="text-center my-5 text-white-50">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p class="mt-2">Loading blog details...</p>
+    </div>
+
+    <div *ngIf="error" class="alert alert-danger" role="alert">
+      {{ error }}
+    </div>
+
+    <div *ngIf="blog && !loading" class="blog-details-card shadow-lg">
+      <button class="btn btn-dark-custom mb-3" (click)="goBack()">
+        <i class="fas fa-arrow-left"></i> Back to all blogs
+      </button>
+      <div class="row">
+        <div class="col-12 text-center">
+          <h2 class="blog-title">{{ blog.title }}</h2>
+          <p class="blog-meta">
+  <small class="text-white-50">
+    By {{ blog.user?.username }} | Published on
+    {{ blog.createdAt }}
+  </small>
+</p>
+          <hr class="border-dark-subtle" />
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-12 text-center" *ngIf="blog.imageUrl">
+          <img
+            [src]="blog.imageUrl"
+            class="img-fluid blog-image"
+            alt="{{ blog.title }}"
+          />
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-12">
+          <p class="blog-description">{{ blog.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

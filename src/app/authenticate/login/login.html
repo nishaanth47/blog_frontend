@@ -1,0 +1,49 @@
+<div class="d-flex align-items-center justify-content-center vh-100 bg-white-custom">
+  <div class="main-container-bw shadow-lg">
+    <div class="panel-bw gradient-panel-login-bw d-flex flex-column align-items-center justify-content-center text-center p-5">
+      <h1 class="form-title-bw text-center mb-3">Welcome to BlogVerse</h1>
+      <h1 class="panel-title-bw">Hello, Friend!</h1>
+      <p class="panel-subtitle-bw">Enter your personal details and start your journey with us</p>
+      <button (click)="onSignUp()" class="btn-panel-bw">SIGN UP</button>
+    </div>
+    <div class="panel-bw form-panel-bw p-5">
+      <h2 class="form-title-bw text-center mb-4">Sign in</h2>
+      <div class="social-icons-bw mb-4 text-center">
+        <a href="#" class="social-icon-bw">f</a>
+        <a href="#" class="social-icon-bw">G+</a>
+        <a href="#" class="social-icon-bw">in</a>
+      </div>
+      <p class="text-center text-muted mb-4">or use your account</p>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <div class="mb-3">
+          <input
+            type="text"
+            class="form-control-bw"
+            placeholder="username"
+            formControlName="username"
+            [class.is-invalid]="loginForm.controls['username'].invalid && loginForm.controls['username'].touched"
+          />
+        </div>
+        <div class="mb-3">
+          <input
+            type="password"
+            class="form-control-bw"
+            placeholder="Password"
+            formControlName="password"
+            [class.is-invalid]="loginForm.controls['password'].invalid && loginForm.controls['password'].touched"
+          />
+          <a href="#" class="forgot-password-bw text-center mt-2 d-block">Forgot your password?</a>
+        </div>
+        <div class="d-grid mt-4">
+          <button
+            type="submit"
+            class="btn-custom-bw"
+            [disabled]="loginForm.invalid"
+          >
+            SIGN IN
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

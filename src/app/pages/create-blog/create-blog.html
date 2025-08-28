@@ -1,0 +1,38 @@
+
+
+<div class="goback"><button class="btn btn-dark text-white mb-4" (click)="goToAllBlogs()">
+    ← Go Back
+  </button>
+  </div>
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-lg border-0 black-white-card">
+        <div class="card-body p-4 black-white-body">
+          <h2 class="text-center mb-4 text-white-custom-heading">Create Blog</h2>
+          <form (ngSubmit)="submitBlog()" #blogForm="ngForm">
+            <div class="mb-3">
+              <label for="title" class="form-label text-white-custom">Title:</label>
+              <input id="title" type="text" name="title" [(ngModel)]="blog.title" class="form-control black-white-input" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="description" class="form-label text-white-custom">Description:</label>
+              <textarea id="description" name="description" [(ngModel)]="blog.description" class="form-control black-white-textarea" required></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label for="imageUrl" class="form-label text-white-custom">Image URL:</label>
+              <input id="imageUrl" type="text" name="imageUrl" [(ngModel)]="blog.imageUrl" class="form-control black-white-input" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary-custom w-100 black-white-btn" [disabled]="blogForm.invalid">Submit</button>
+          </form>
+
+          <div *ngIf="success" class="alert alert-success-custom mt-3 text-center">{{ success }}</div>
+          <div *ngIf="error" class="alert alert-danger-custom mt-3 text-center">{{ error }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

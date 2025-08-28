@@ -1,0 +1,39 @@
+<div class="container mt-4">
+  <button class="btn btn-dark text-white mb-4" (click)="goToAllBlogs()">
+    ← Go Back
+  </button>
+</div>
+<div class="container mt-4">
+  <div *ngIf="!loading && blogs.length > 0">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div *ngFor="let blog of blogs" class="col d-flex"(click)="goToBlogDetails(blog.id)">
+        <div class="card blog-card-full-height shadow-sm">
+          <div class="blog-card-img-container-bw" *ngIf="blog.imageUrl">
+            <img [src]="blog.imageUrl" class="card-img-top blog-image-bw" alt="{{ blog.title }}" />
+          </div>
+          <div class="card-body-bw d-flex flex-column">
+            <h5 class="card-title-bw">{{ blog.title }}</h5>
+            <p class="card-text-bw">{{ blog.description }}</p>
+            <div class="mt-auto blog-meta-bw">
+              <small class="text-muted-bw">
+                Published: {{ blog.createdAt }}
+              </small>
+            </div>
+          </div>
+          <div class="card-footer-bw d-flex justify-content-end p-3">
+            <button class="btn btn-sm btn-outline-light-custom me-2" (click)="editBlog(blog)">Edit</button>
+            <button class="btn btn-sm btn-outline-danger-custom" (click)="deleteBlog(blog.id)">Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="blogs.length === 0" class="text-center mt-5" style="color: black;">
+  <h3>😔 No blogs found for this user.</h3>
+  <p class="text-muted">You can create a new blog to get started!</p>
+</div>
+
+<div *ngIf="error" class="alert alert-danger mt-4 text-center" style="color: black;">
+  {{ error }}
+</div>

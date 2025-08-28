@@ -1,0 +1,68 @@
+
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.theme-container {
+  background-color: #121212;
+  min-height: 100vh;
+}
+
+
+.blog-details-card {
+  background-color: #1f1f1f;
+  padding: 3rem;
+  border-radius: 10px;
+  border: 1px solid #333;
+  color: #e0e0e0;
+}
+
+.blog-details-card .btn-dark-custom {
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+  border: 1px solid #444;
+  transition: all 0.3s ease;
+}
+
+.blog-details-card .btn-dark-custom:hover {
+  background-color: #383838;
+  border-color: #666;
+}
+
+
+.blog-title {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.blog-meta {
+  font-size: 0.9rem;
+  color: #888 !important;
+}
+
+.blog-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+.blog-image {
+  max-height: 500px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.spinner-border {
+  color: #e0e0e0 !important;
+}
+
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.5) !important;
+}

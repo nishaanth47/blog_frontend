@@ -1,0 +1,113 @@
+
+body {
+  background-color: #121212;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e0e0;
+}
+
+.container-py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+
+.black-white-card {
+  border-radius: 15px;
+  background-color: #1f1f1f;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.black-white-card:hover {
+  transform: translateY(-5px);
+}
+
+.black-white-body {
+  background-color: #1f1f1f;
+  border-radius: 15px;
+}
+
+/* Headings and Text */
+.text-white-custom-heading {
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.text-white-custom {
+  color: #e0e0e0 !important;
+}
+
+.text-muted-bw {
+  color: #888 !important;
+}
+
+/* Form Elements */
+.black-white-input,
+.black-white-textarea {
+  background-color: #2c2c2c;
+  border: 1px solid #444;
+  color: #fff;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+.black-white-input:focus,
+.black-white-textarea:focus {
+  background-color: #383838;
+  border-color: #888;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.1);
+}
+
+textarea.black-white-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Buttons */
+.black-white-btn {
+  background-color: #fff;
+  color: #121212;
+  border: 1px solid #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border-radius: 50px;
+}
+
+.black-white-btn:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.02);
+}
+
+.black-white-btn:disabled {
+  background-color: #adb5bd;
+  color: #6c757d;
+  border-color: #adb5bd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+.alert-success-custom {
+  background-color: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+
+.alert-danger-custom {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.spinner-border.text-white-custom {
+  color: #fff !important;
+}
+.goback {
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
